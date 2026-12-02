@@ -13,7 +13,12 @@
   </Folder>
 
   <!-- Future microservices -->
-  <Folder Name="/src/Services/Ordering/" />
+  <Folder Name="/src/Services/Ordering/">
+    <Project Path="src/Services/Ordering/Ecommerce.Ordering.Api/Ecommerce.Ordering.Api.csproj" />
+    <Project Path="src/Services/Ordering/Ecommerce.Ordering.Application/Ecommerce.Ordering.Application.csproj" />
+    <Project Path="src/Services/Ordering/Ecommerce.Ordering.Domain/Ecommerce.Ordering.Domain.csproj" />
+    <Project Path="src/Services/Ordering/Ecommerce.Ordering.Infrastructure/Ecommerce.Ordering.Infrastructure.csproj" />
+  </Folder>
   <Folder Name="/src/Services/Identity/" />
   <Folder Name="/src/Services/Notification/" />
 
