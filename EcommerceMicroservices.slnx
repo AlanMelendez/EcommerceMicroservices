@@ -30,7 +30,9 @@
   <Folder Name="/src/BuildingBlocks/" />
 
   <!-- Tests -->
-  <Folder Name="/tests/" />
+  <Folder Name="/tests/">
+    <Project Path="tests/Ecommerce.Ordering.Domain.Tests/Ecommerce.Ordering.Domain.Tests.csproj" />
+  </Folder>
 
   <!-- Deployment -->
   <Folder Name="/deploy/" />
