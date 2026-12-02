@@ -1,4 +1,5 @@
 ﻿using Ecommerce.Catalog.Application.Abstractions.Caching;
+using Ecommerce.Catalog.Application.Abstractions.Caching;
 using Ecommerce.Catalog.Application.Abstractions.Persistence;
 using Ecommerce.Catalog.Application.Common.Results;
 using MediatR;
